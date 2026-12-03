@@ -6,3 +6,6 @@ BSIT Part IV - University of Sindh, Jamshoro
 - docker/ : Dockerfile
 - terraform/ : Infrastructure as Code (Docker provider)
 - .github/workflows/ : CI pipeline
+
+## Author
+Manzoor Shahzaib - BSIT Part IV
